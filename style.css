@@ -1,0 +1,22 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+div{
+    background-color: blueviolet;
+    color: black;
+    text-align: center;
+    padding: 10px;
+   
+   
+}
+.one{
+    display: flex;
+    flex-wrap: wrap;
+}
+.one div{
+    width: 200px;
+    text-align: center;
+    flex-basis: 30%;
+    justify-content: space-between;
+}
